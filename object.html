@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Reference</title>
+</head>
+<body>
+    <script>
+        document.writeln("Create an Object" + "<br>")
+        let student={
+            display(){
+        document.writeln("Iam a Student" + "<br>")
+            }
+        }
+        student.display();
+         childOb=Object.create(student) //here s1 inherits properties from student
+           childOb.regno = 1
+childOb.name="venkat"
+document.writeln("register number:" +childOb.regno+"<br>")
+document.writeln("name: "+childOb.name+"<br>")
+        childOb.display()
+    </script>
+</body>
+</html>
